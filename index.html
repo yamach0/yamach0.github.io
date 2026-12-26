@@ -6,95 +6,126 @@
 <title>Akarie（アカリエ）</title>
 <meta name="description" content="Akarie（アカリエ）は、子どもが楽しく学べるアプリと、すぐに遊べるゲームを作る個人の制作工房です。">
 <meta name="google-site-verification" content="IqELHgQKK407rFqSLWDR1eQ4TCYcIIwKj_elySplSzU" />
-<link rel="icon" href="favicon.png">
+<link rel="icon" href="favicon.svg">
 <link rel="canonical" href="https://yamach0.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="Akarie">
 <meta property="og:title" content="Akarie（アカリエ）">
-<meta property="og:description" content="子どもが楽しく学べるアプリと、すぐに遊べるゲームを作る個人の制作工房です。">
+<meta property="og:description" content="Akarie（アカリエ）は、子どもが楽しく学べるアプリと、すぐに遊べるゲームを作る個人の制作工房です。">
 <meta property="og:url" content="https://yamach0.github.io/">
 <meta property="og:image" content="https://yamach0.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@500;700&display=swap">
-<link rel="stylesheet" href="site.css">
-<style>
-.hero{position:relative;height:clamp(560px,84vh,760px);background:linear-gradient(#39417f,#7b62a3 38%,#f0958c 68%,#ffd3ad 88%);color:#fff;overflow:hidden}
-.hero .txt{position:relative;z-index:2;padding-top:clamp(84px,11vh,120px)}
-.hero h1{font-size:clamp(52px,9vw,104px);line-height:1}
-.hero h1 small{display:block;font-size:18px;margin-top:10px}
-.hero p{margin-top:16px;font-size:clamp(17px,2vw,20px);font-weight:700;max-width:24em}
-.hero>.hills{position:absolute;inset:auto 0 0;width:100%;height:62%}
-.hero img,.shop{position:absolute;bottom:0}
-.king{width:clamp(180px,25vw,310px);right:7%;bottom:7%!important;animation:br 3.2s ease-in-out infinite alternate;transform-origin:50% 100%}
-.me{width:clamp(84px,10vw,128px);right:calc(9% + clamp(180px,25vw,310px));bottom:4%!important}
-.shop{width:clamp(150px,23vw,290px);left:6%;bottom:12%!important}
-@keyframes br{to{transform:scale(1.02,1.035)}}@media(prefers-reduced-motion:reduce){.king{animation:none}}
-.maou{background:var(--grass);position:relative;overflow:hidden}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
-.two p{margin-top:14px;max-width:32em}
-.gang{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:6px}
-.gang .big{grid-column:1/-1;width:62%;margin:auto}
-.machi{background:#ffe9c9}
-.machi .pic{display:block;background:#fbe6c3;border-radius:22%;width:min(340px,78%);margin:auto;overflow:hidden;border:6px solid #4a3a2c}
-.machi .pic img{width:100%;height:auto}
-.sub{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}.sub a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
-.about{background:var(--dusk);color:#fff}
-.about dl{margin:20px 0 0;display:grid;grid-template-columns:6em 1fr;gap:10px}.about dd{margin:0;overflow-wrap:anywhere}.about dt{color:var(--lamp);font-weight:700}
-@media(max-width:700px){.two{grid-template-columns:1fr}.hero{height:640px}.king{right:3%}.me{right:calc(1% + clamp(180px,25vw,310px));bottom:1%!important}.shop{bottom:26%!important;left:4%;width:150px}.machi .pic{width:220px;order:-1}.gang .big{width:70%}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
-<nav class="nav" style="color:#fff"><div class="in"><a class="logo" href="./">Akarie</a><div><a href="#works">ゲームとアプリ</a><a href="#contact">お問い合わせ</a></div></div></nav>
-<header class="hero">
-  <svg class="hills" viewBox="0 0 1200 470" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 190Q220 60 470 170T900 120t300 90v260H0z" fill="#8b5f9a"/>
-    <path d="M0 290Q180 170 430 250t420-20 350 40v200H0z" fill="#5c6f8f"/>
-    <path d="M0 360Q240 250 560 340t640-30v160H0z" fill="#4c8a63"/>
-    <path d="M0 440Q320 350 660 405t540-15v80H0z" fill="#6fb552"/>
-  </svg>
-  <svg class="shop" viewBox="0 0 290 270" aria-hidden="true" style="height:auto" fill="none" stroke="#33264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M36 118h218v146H36z" fill="#fff0cf"/><path d="M200 121h51v140h-51z" fill="#e5c08f" stroke="none"/>
-    <path d="M62 40h166v34H62z" fill="#fffaf0"/><path d="M52 40l18-22h150l18 22z" fill="#3f7a56"/>
-    <path d="M10 122l40-50h190l40 50z" fill="#5a9c6c"/><path d="M196 75h42l37 44h-54z" fill="#3f7a56" stroke="none"/>
-    <path d="M56 158h88v62H56z" fill="#ffd24a"/><path d="M100 158v62M56 188h88"/>
-    <path d="M168 152h60v112h-60z" fill="#a8623a"/><path d="M180 164h36v34h-36z" fill="#ffd24a"/><circle cx="217" cy="218" r="3" fill="#33264d"/>
-    <path d="M48 122h194v24H48z" fill="#3a5fa8"/><path d="M96 122v24M145 122v24M194 122v24"/>
-    <path d="M22 124v12M268 124v12"/><ellipse cx="22" cy="152" rx="13" ry="17" fill="#ff7a5c"/><ellipse cx="268" cy="152" rx="13" ry="17" fill="#ff7a5c"/>
-    <text x="145" y="65" text-anchor="middle" font-size="23" fill="#33264d" stroke="none" font-family="Mochiy Pop One,sans-serif">おにぎり</text>
-  </svg>
-  <img class="me" src="maou/img/hero0.svg" alt="ヤマネの子の主人公">
-  <img class="king" src="maou/img/king0.svg" alt="ベッドで寝ている魔王">
-  <div class="in txt">
-    <h1>Akarie<small>アカリエ</small></h1>
-    <p>子どもが楽しく学べるアプリと、すぐに遊べるゲームを作っている、個人の制作工房です。</p>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="">Akarie</a>
+    <nav aria-label="ページ内"><a href="#maou">魔王が起きるまで</a><a href="#machikado">まちかどバイト算数</a><a href="#faq">よくある質問</a><a href="#support">お問い合わせ</a></nav>
   </div>
 </header>
-<main id="works">
-<section class="maou band"><div class="in two">
-  <div>
-    <h2>魔王が起きるまで</h2>
-    <p>魔王が寝ているあいだの45秒で、どこまで強くなれる？ 自分より小さい数字の敵にぶつかって数字を増やし、起きる前に魔王をたおすゲームです。</p>
-    <div class="row"><a class="btn go soon" data-link="demo" data-label="体験版であそぶ">体験版は準備中</a><a class="btn" href="maou/">くわしく見る</a></div>
+
+<main id="top">
+<section class="hero">
+  <div class="sky" aria-hidden="true"><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1><span class="logo-text">Akarie<small>アカリエ</small></span></h1>
+      <p class="lead">楽しく<span class="hl">学べる</span>アプリと、<br>すぐに<span class="hl">遊べる</span>ゲーム。</p>
+      <p class="hero-sub">Akarie は、子どもが楽しく学べるアプリと、短い時間で遊べるゲームを作っている、個人の制作工房です。</p>
+      <div class="cta"><a class="btn big soon" data-link="demo" data-label="体験版であそぶ（無料）">体験版は準備中</a></div>
+      <ul class="chips"><li>登録なし</li><li>体験版は広告なし</li><li>スマホでもパソコンでも</li></ul>
+    </div>
+    <div class="hero-visual"><div class="phone tall video"><video id="pv" src="maou/play.mp4" poster="maou/shot/poster.webp" width="480" height="984" autoplay muted loop playsinline preload="metadata" aria-label="「魔王が起きるまで」のプレイ動画"></video></div></div>
   </div>
-  <div class="gang"><img class="big" src="maou/img/king5.svg" alt=""><img src="maou/img/sheep.svg" alt=""><img src="maou/img/hero2.svg" alt=""><img src="maou/img/owl.svg" alt=""></div>
-</div></section>
-<section class="machi band"><div class="in two">
-  <a class="pic" href="https://yamach0.github.io/machikado-baito-sansu-support/"><img src="machikado-icon.png" width="256" height="256" alt="まちかどバイト算数のホームページへ"></a>
-  <div>
-    <h2>まちかどバイト算数</h2>
-    <p>町のお店でアルバイトをしながら、小学校の算数を楽しく練習できるゲームです。iPhone・iPad 向けに配信中です。Android 版は準備中です。</p>
-    <div class="row"><a class="btn" href="https://apps.apple.com/jp/app/id6820797295">App Store で見る</a><a class="btn" href="https://yamach0.github.io/machikado-baito-sansu-support/">ホームページ</a></div>
-    <div class="sub"><a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">プライバシーポリシー</a></div>
+  <div class="hill" aria-hidden="true"><div class="parade">
+    <img src="maou/img/hero0.svg" alt="" data-happy="maou/img/hero2.svg"><img src="machi/granny.webp" alt="" data-happy="machi/granny_happy.webp"><img src="maou/img/king0.svg" alt="" data-happy="maou/img/king0-up.svg"><img src="machi/hen.webp" alt="" data-happy="machi/hen_happy.webp"><img src="maou/img/sheep.svg" alt=""><img src="machi/owl.webp" alt="" data-happy="machi/owl_happy.webp">
+  </div></div>
+</section>
+
+<section id="maou" class="panel cream">
+  <div class="wrap">
+    <p class="kicker reveal">ゲーム</p>
+    <h2 class="reveal">魔王が起きるまで</h2>
+    <p class="sub reveal">魔王が寝ているあいだの45秒で、小さい数字の敵から順にたおして強くなるゲームです。 <b>魔王をタップすると、起きてしまいます。</b></p>
+    <div class="talkers three">
+      <button type="button" class="talker reveal" data-say="うるさいぞ！">
+        <span class="bubble"><span>すやすや…</span></span>
+        <img src="maou/img/king1.svg" width="320" height="318" alt="寝ているもりのいびき王" loading="lazy">
+        <span class="name">もりのいびき王</span><span class="place">もり</span>
+      </button>
+      <button type="button" class="talker reveal" data-say="ぷるぷるっ！">
+        <span class="bubble"><span>すやすや…</span></span>
+        <img src="maou/img/king5.svg" width="320" height="318" alt="寝ているぷるぷる女王" loading="lazy">
+        <span class="name">ぷるぷる女王</span><span class="place">おかしの国</span>
+      </button>
+      <button type="button" class="talker reveal" data-say="ガオー！">
+        <span class="bubble"><span>すやすや…</span></span>
+        <img src="maou/img/king9.svg" width="320" height="318" alt="寝ているゆめの大魔王" loading="lazy">
+        <span class="name">ゆめの大魔王</span><span class="place">ゆめの空</span>
+      </button>
+    </div>
+    <div class="cta center"><a class="btn soon" data-link="demo" data-label="体験版であそぶ（無料）">体験版は準備中</a><a class="btn white" href="maou/">くわしく見る</a></div>
   </div>
-</div></section>
+</section>
+
+<section id="machikado" class="panel green">
+  <div class="wrap">
+    <p class="kicker reveal">学べるアプリ</p>
+    <h2 class="reveal"><img class="title-img" src="machi/logo.webp" width="900" height="360" alt="まちかどバイト算数"></h2>
+    <p class="sub reveal">おにぎり屋さんの注文を数えたり、駅で電車の時刻を読んだり。町のお店でアルバイトをしながら、小学校の算数を楽しく練習できるゲームです。iPhone・iPad 向けに配信中です。</p>
+    <div class="shots">
+      <figure><div class="phone small"><img src="machi/shift.webp" width="1519" height="702" loading="lazy" alt="おにぎり屋で注文の数を答える画面"></div><figcaption>お客さんの注文に答える</figcaption></figure>
+      <figure><div class="phone small"><img src="machi/clock.webp" width="1519" height="702" loading="lazy" alt="駅で時計を読んで答える画面"></div><figcaption>駅で時計を読む</figcaption></figure>
+      <figure><div class="phone small"><img src="machi/pass.webp" width="1519" height="702" loading="lazy" alt="合格してバイト代をもらう画面"></div><figcaption>合格するとバイト代がもらえる</figcaption></figure>
+    </div>
+    <div class="cta center"><a class="btn" href="https://apps.apple.com/jp/app/id6820797295">App Store で無料ダウンロード</a><a class="btn white" href="https://yamach0.github.io/machikado-baito-sansu-support/">ホームページを見る</a></div>
+  </div>
+</section>
+
+<section id="faq" class="panel cream">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details><summary>「魔王が起きるまで」はどこで遊べますか？</summary><p>このサイトの体験版で、最初の5ステージを無料で遊べます。アプリのダウンロードや登録はいりません。続きが遊べるアプリ版と Steam 版は準備中です。</p></details>
+      <details><summary>「まちかどバイト算数」は何歳から遊べますか？</summary><p>小学1〜6年生が目安です。ふりがなと声があるので、低学年でもひとりで遊べます。料金などくわしいことは、<a href="https://yamach0.github.io/machikado-baito-sansu-support/">まちかどバイト算数のホームページ</a>をご覧ください。</p></details>
+      <details><summary>プライバシーポリシーはどこにありますか？</summary><p>「まちかどバイト算数」のものは、<a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">こちらのページ</a>にあります。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="finale">
+  <div class="wrap">
+    <div class="jumpers" aria-hidden="true"><img src="maou/img/hero2.svg" alt="" loading="lazy"><img src="machi/granny_happy.webp" alt="" loading="lazy"><img src="maou/img/king5.svg" alt="" loading="lazy"><img src="machi/hen_happy.webp" alt="" loading="lazy"><img src="maou/img/owl.svg" alt="" loading="lazy"></div>
+    <h2>45秒だけ、遊んでいきませんか？</h2>
+    <p>最初の5ステージは無料。開いたらすぐに遊べます。</p>
+    <a class="btn big soon" data-link="demo" data-label="体験版であそぶ（無料）">体験版は準備中</a>
+  </div>
+</section>
+
+<section id="support" class="panel cream">
+  <div class="wrap support">
+    <h2>お問い合わせ</h2>
+    <p>ご意見・不具合のご連絡は、下のメールアドレスまでお送りください。アプリやゲームの名前と、お使いの端末、どの画面で何が起きたかを書いていただけると助かります。</p>
+    <p class="mail"><a href="mailto:support.akarie@gmail.com">support.akarie@gmail.com</a></p>
+  </div>
+</section>
+
+<section class="panel blue" lang="en">
+  <div class="wrap support">
+    <h2>About Akarie</h2>
+    <p>Akarie is an independent studio making playful learning apps for children and quick, pick-up-and-play games. <a href="https://yamach0.github.io/machikado-baito-sansu-support/en.html"><em>Town Job Math</em></a> (まちかどバイト算数), a math practice game set in a small town, is on the App Store.</p>
+  </div>
+</section>
 </main>
-<section class="about band" id="contact"><div class="in two">
-  <div><h2>お問い合わせ</h2>
-    <dl><dt>屋号</dt><dd>Akarie（アカリエ）</dd><dt>メール</dt><dd><a href="mailto:support.akarie@gmail.com">support.akarie@gmail.com</a></dd></dl></div>
-  <div lang="en"><h3>About Akarie</h3><p>Akarie is an independent studio making playful learning apps for children and quick, pick-up-and-play games. <em>Machikado Baito Sansu</em>, a math practice game set in a small town, is on the App Store.</p></div>
-</div></section>
-<footer><div class="in"><span>© 2026 Akarie</span></div></footer>
-<script src="links.js"></script>
+
+<footer><div class="wrap"><span style="align-self:center">© 2026 Akarie</span><a href="maou/">魔王が起きるまで</a><a href="https://yamach0.github.io/machikado-baito-sansu-support/">まちかどバイト算数</a><a href="#support">お問い合わせ</a></div></footer>
+<div class="sticky-cta"><a class="btn soon" data-link="demo" data-label="体験版であそぶ（無料）">体験版は準備中</a></div>
+<script src="links.js?v=2"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>
