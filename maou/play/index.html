@@ -63,9 +63,9 @@ button:focus-visible{outline:4px solid var(--blue);outline-offset:2px}
 button.go{width:100%;font-size:23px;background:var(--red);color:#fff;box-shadow:0 5px 0 var(--ink);padding:9px;border-radius:18px}button.go:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
 .lab{display:flex;justify-content:space-between;align-items:center;margin:14px 2px 5px;font-size:15px}.lab b{font-size:19px;display:flex;align-items:center;gap:5px}
 .coin{display:inline-block;width:19px;height:19px;border-radius:50%;background:var(--gold);border:3px solid var(--ink);vertical-align:-3px}
-#shop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-#shop button{display:grid;justify-items:center;gap:1px;padding:7px 3px;font-size:14px;line-height:1.3;background:#fff}#shop svg{width:38px;height:38px}#shop button:disabled{background:#e9e5da;color:#6a6a62;cursor:default}
-#shop button.can{background:#ffe99a}#shop em{font-style:normal;font-size:15px}
+.shop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.shop button{display:grid;justify-items:center;gap:1px;padding:7px 3px;font-size:14px;line-height:1.3;background:#fff}.shop svg{width:38px;height:38px}.shop button:disabled{background:#e9e5da;color:#6a6a62;cursor:default}
+.shop button.can{background:#ffe99a}.shop em{font-style:normal;font-size:15px}
 #home footer #dl{display:flex;gap:8px;margin-top:8px}#dl #daily{flex:1;max-width:none;margin:0}#dl .rk{margin:0}.rk{background:#ffe99a;font-size:15px;margin-top:10px}#card .rk{width:100%}
 #daily{width:100%;margin-top:8px;background:#dcecff;font-size:17px;line-height:1.2}#daily small{display:block;font-size:13px}
 #hl{margin:0 0 8px;font-size:14px}#hl:empty{display:none}.h{width:24px;vertical-align:-5px;margin-right:1px}
@@ -87,13 +87,13 @@ button.go{width:100%;font-size:23px;background:var(--red);color:#fff;box-shadow:
 #mtop{position:absolute;left:0;right:0;top:0;background:#cfe6ff}#mtop p{position:absolute;left:0;right:0;top:36%;margin:0;text-align:center;font-size:16px}
 #here{position:absolute;z-index:2;left:10px;top:calc(56px + var(--st));font-size:15px;padding:4px 14px;background:#ffe99a}
 @media(prefers-reduced-motion:reduce){#me,.mb,.cl,.zz,.nd.cur::before{animation:none}}
-#home footer{background:var(--paper);border-top:4px solid var(--ink);padding:0 14px calc(12px + var(--sb));border-radius:22px 22px 0 0;margin-top:-18px;z-index:1}#home footer>*{max-width:520px;margin-left:auto;margin-right:auto;display:flex}#home footer #shop{display:grid}#home footer #daily{display:block}#home .lab{margin-top:8px}
+#home footer{background:var(--paper);border-top:4px solid var(--ink);padding:0 14px calc(12px + var(--sb));border-radius:22px 22px 0 0;margin-top:-18px;z-index:1}#home footer>*{max-width:520px;margin-left:auto;margin-right:auto;display:flex}#home footer .shop{display:grid}#up2{margin:0 0 12px}#up2>p{margin:0 2px 4px;font-size:14px;display:flex;justify-content:space-between}#up2 .shop svg{display:none}#up2 .shop button{padding:4px 2px}#home footer #daily{display:block}#home .lab{margin-top:8px}
 #pop,#ad{position:fixed;inset:0;display:grid;place-items:center;background:#2a1a2690;padding:14px;z-index:5}#pc{width:min(370px,100%);background:var(--paper);border:4px solid var(--ink);border-radius:26px;box-shadow:0 8px 0 var(--ink);padding:16px;text-align:center}#pc h2{margin:0;font-size:26px}#pc p{margin:4px 0 10px}#pc p b{font-size:24px;color:var(--red)}#pc button{width:100%;margin-top:10px;font-size:15px}#pc{max-height:calc(100dvh - 24px);overflow-y:auto}#pc .gd:disabled b{background:#8d80a0}#pc button.go{font-size:18px;background:var(--red)}.pi{height:130px}
 #buy{font-size:14px;padding:4px 14px;margin-left:8px;background:#ffe99a}
 #cash{position:fixed;inset:0;display:grid;place-items:center;background:#2b2036e8;color:#fff;text-align:center;z-index:7;padding:16px}#cash b{font-size:24px}#cash p{margin:6px}#cash button{color:var(--ink);margin:10px 5px 0;min-width:120px}
 #toast{position:fixed;left:50%;bottom:calc(90px + var(--sb));transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:16px;padding:9px 16px;font-size:15px;z-index:8;width:max-content;max-width:90%}
 #pc .gd{display:flex;justify-content:space-between;align-items:center;text-align:left;background:#fff;font-size:16px;margin-top:8px}.gd small{display:block;font-size:13px}.gd b{background:var(--red);color:#fff;border-radius:12px;padding:3px 12px;font-size:15px;white-space:nowrap}
-#shop small{font-size:12px}#sec.fast{color:#ff6a5a}
+.shop small{font-size:12px}#sec.fast{color:#ff6a5a}
 #ad{background:#2b2036;color:#fff;text-align:center;z-index:6}#ad p{margin:4px}#ad b{font-size:34px}
 @media(max-height:460px){#msg{right:auto;padding:0 10px;bottom:10px}#msg h1{font-size:17px}#msg p{font-size:14px}}
 @media(max-height:700px){#vs img{height:64px}#card h2{font-size:24px}#stars svg{width:32px}.lab{margin-top:8px}}
@@ -118,11 +118,11 @@ button.go{width:100%;font-size:23px;background:var(--red);color:#fff;box-shadow:
 <button id="mute" aria-label="音を消す" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="#2a2140" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6h4l5 4V5L7 9z" fill="#2a2140"/><path class="on" d="M16 9q2 3 0 6M19 6q4 6 0 12"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
 <div id="res" hidden><div id="card" role="dialog" aria-labelledby="rt">
 <h2 id="rt"></h2><div id="vs"></div><div id="stars"></div><p id="did"></p><p id="note"></p>
-<p id="hl"></p><button class="go" id="go"></button>
+<p id="hl"></p><div id="up2" hidden><p>コインで つよくなれる <span><i class="coin"></i> <b id="c2"></b></span></p><div class="shop"></div></div><button class="go" id="go"></button>
 <button id="rk" class="rk" hidden>ランキングを見る</button><div class="two"><button id="x2"></button><button id="tomap">地図へ</button></div>
 </div></div>
 <div id="home" hidden><header><div class="chip"><span id="hr"></span><b id="ht"></b></div><div class="chip"><i class="coin"></i><b id="coins"></b></div></header><div id="road"></div><button id="here" hidden>いまの場所へ</button>
-<footer><div class="lab"><span>コインで強くなる</span><button id="how">あそびかた</button><button id="buy">おみせ</button></div><div id="shop"></div><div id="dl"><button id="daily"></button><button id="rank" class="rk" hidden>ランキング</button></div></footer></div>
+<footer><div class="lab"><span>コインで強くなる</span><button id="how">あそびかた</button><button id="buy">おみせ</button></div><div id="shop" class="shop"></div><div id="dl"><button id="daily"></button><button id="rank" class="rk" hidden>ランキング</button></div></footer></div>
 <div id="pop" hidden><div id="pc" role="dialog"></div></div>
 <div id="cash" hidden><div><p>お支払い（見本）</p><b id="cn"></b><p>本番では ここで アプリの店の画面が出ます。<br>今は お金は かかりません。</p><button id="cy">うけとる</button><button id="cx">やめる</button></div></div>
 <div id="toast" hidden role="status"></div>
@@ -429,7 +429,7 @@ function step(g,dt,ix,iy){ // ix,iy：進みたい向き（長さ1まで）
   else if(g.safe<=0){hurt(g,g.kx,g.ky,2,'むにゃ！');g.kingHit=.5}}
  if(g.time<=0){g.time=0;g.left=0;g.state=g.p>=g.K&&!g.twin&&!g.fence?'win':'lose';g.woke=true;g.ev.push({k:'wake'})}}
 const starsOf=l=>l>=TIME/3?3:l>=TIME/7.5?2:1;
-const costOf=l=>[20,40,70,110,160,230,320,430,560,700][l],maxOf=k=>k=='pillow'?5:10;
+const costOf=l=>[20,40,70,110,160,230,320,430,560,700][l]??700+150*(l-9),maxOf=k=>k=='pillow'?5:k=='boots'?10:30;
 
 // 地図の絵（すべて描き下ろしの SVG）。1つの土地が10ステージぶん。土地ごとに 地面の色・道・大きな目印・小物 を選んで並べる
 // 地面の色：[地面, 濃い地面, 道, ふち・がけ]。ゲーム中の地面にも使う
@@ -862,15 +862,17 @@ function finish(){if(tut)return practiceDone();const won=g.state=='win';if(!cont
  $('vs').innerHTML=`<div class="${won?'win':'out'}"><img alt="主人公" src="${uri(heroSvg(form,0))}"><b>${g.p}</b></div><span class="n">${won?'＞':'＜'}</span><div class="${won?'out':'win'}"><img alt="魔王" src="${uri(kingOf(g.st.a,!won||g.woke?1:0))}"><b>${g.K}</b></div>`;
  $('stars').innerHTML=won?[1,2,3].map(i=>`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="${i<=st?'#ffc83d':'#e9e5da'}" stroke="#2a2140" stroke-width="3" stroke-linejoin="round"/></svg>`).join(''):'';
  $('did').innerHTML=`${Math.min(g.max,Math.round(g.t))}秒で <b>${g.kills}</b>体たおして <b>${g.p}</b> まで育った`;$('note').textContent=(won?`のこり ${left.toFixed(1)}秒${news}`:`あと ${g.K-g.p} で勝てた`)+`　コイン +${c}`;
- $('go').textContent=won&&!daily?(n+1<LAST?'つぎのステージ':HOST.trial?'つづきを見る':NS+'ステージ ぜんぶクリア！'):'もういちど';$('rk').hidden=!(GC&&daily);$('hl').innerHTML=usesHeart()?(won?'勝ったので ハートは へらない':`ハート のこり ${heartRow()}`):'';$('res').hidden=false;$('res').scrollTop=0;$('go').focus({preventScroll:true});
+ $('go').textContent=won&&!daily?(n+1<LAST?'つぎのステージ':HOST.trial?'つづきを見る':NS+'ステージ ぜんぶクリア！'):'もういちど';$('rk').hidden=!(GC&&daily);$('hl').innerHTML=usesHeart()?(won?'勝ったので ハートは へらない':`ハート のこり ${heartRow()}`):'';panel();$('res').hidden=false;$('res').scrollTop=0;$('go').focus({preventScroll:true});
  if(won)se('star',st);else se('lose')}
 const UP=[['sword','さいしょ +3','<path d="M8 32 28 8l5-1-1 5L12 36z" fill="#dfe9ee"/><path d="m6 24 12 12M8 34l-4 4" stroke-width="4"/>'],['boots','足がはやい','<path d="M12 5h12v17q12 2 12 12H10z" fill="#e5483a"/><path d="M10 34h26" stroke-width="5"/>'],['pillow','ねむり +1秒','<path d="M5 11q15 4 30 0-3 9 0 19-15-4-30 0 3-10 0-19z" fill="#9fd4ff"/><path d="M15 16h9l-9 9h9"/>']];
 let gain=0;
 const HSVG=on=>`<svg class="h" viewBox="0 0 32 30" aria-hidden="true"><path d="M16 27C-4 14 3 2 10 3q4 0 6 5 2-5 6-5c7-1 14 11-6 24z" fill="${on?'#ff6f92':'#e6dccf'}" stroke="${on?'#b8446e':'#b9a898'}" stroke-width="2.6" stroke-linejoin="round"/>${on?'<path d="M8 9q1-3 4-3" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/>':''}</svg>`;
 const heartRow=()=>Array.from({length:HMAX},(_,i)=>HSVG(i<hearts())).join('');
 function panel(){$('coins').textContent=S.coins;
- $('shop').innerHTML=UP.map(([k,t,s])=>{const l=S.up[k],c=costOf(l),mx=maxOf(k),can=l<mx&&S.coins>=c;return`<button id="u-${k}" class="${can?'can':''}" ${can?'':'disabled'}><svg viewBox="0 0 40 42" fill="none" stroke="#2a2140" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${s}</svg>${t}<small>Lv ${l}</small><em>${l>=mx?'さいだい':'<i class="coin"></i> '+c}</em></button>`}).join('');
- UP.forEach(([k])=>$('u-'+k).onclick=()=>{const c=costOf(S.up[k]);if(S.up[k]>=maxOf(k)||S.coins<c)return;S.coins-=c;S.up[k]++;save();se('coin');panel()});
+ // 同じ強化を、地図の下と結果画面の両方に出す。結果画面には、買えるものがあるときだけ出す
+ $('c2').textContent=S.coins;let any=false;for(const box of document.querySelectorAll('.shop')){box.innerHTML='';for(const[k,t,s]of UP){const l=S.up[k],c=costOf(l),mx=maxOf(k),can=l<mx&&S.coins>=c,b=document.createElement('button');any=any||can;b.className=can?'can':'';b.dataset.k=k;b.disabled=!can;b.innerHTML=`<svg viewBox="0 0 40 42" fill="none" stroke="#2a2140" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${s}</svg>${t}<small>Lv ${l}</small><em>${l>=mx?'さいだい':'<i class="coin"></i> '+c}</em>`;
+  b.onclick=()=>{const c=costOf(S.up[k]);if(S.up[k]>=maxOf(k)||S.coins<c)return;S.coins-=c;S.up[k]++;save();se('coin');const keep=!$('up2').hidden;panel();if(keep)$('up2').hidden=false};box.append(b)}}
+ $('up2').hidden=!any;
  const b=S.daily[dkey()];$('dl').hidden=HOST.trial;$('daily').innerHTML='きょうの魔王<small>'+(b!==undefined?`のこり${b.toFixed(1)}秒で勝利`:'ハートを使わない')+'</small>'}
 function tickHearts(){const k=hearts();$('hr').parentNode.hidden=!HOST.hearts;$('hr').innerHTML=freePass()?HSVG(1):heartRow();$('ht').textContent=freePass()?'つかいほうだい '+mmss(S.free-Date.now()):k>=HMAX?'まんたん':'つぎまで '+rest();$('buy').hidden=!HOST.shop;if(!$('pop').hidden&&$('pop').dataset.k=='heart'){if(k>0||freePass())$('pop').hidden=true;else $('pt').textContent=rest()}}
 // 地図：下から上へ続く1本道。土地（10ステージ）ごとに1枚の絵を焼き、見えている近くの土地だけを置く。だから何ステージに増えても重くならない
@@ -917,7 +919,7 @@ const demoAd=mid=>new Promise(ok=>{let k=3;const a=$('ad');a.hidden=false;$('an'
 const demoBuy=p=>new Promise(ok=>{const e=$('cash');e.hidden=false;$('cn').textContent=p.t;$('cy').onclick=()=>{e.hidden=true;ok(true)};$('cx').onclick=()=>{e.hidden=true;ok(false)}});
 $('buy').onclick=()=>shop();$('rk').onclick=$('rank').onclick=()=>rank();$('rank').hidden=!GC;
 $('road').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled)setup(+b.dataset.i)};
-$('x2').onclick=()=>ad('coins',()=>{S.coins+=gain;save();$('x2').hidden=true;$('note').textContent+=`（+${gain}）`;se('coin')});
+$('x2').onclick=()=>ad('coins',()=>{S.coins+=gain;save();$('x2').hidden=true;panel();$('note').textContent+=`（+${gain}）`;se('coin')});
 $('tomap').onclick=()=>between(()=>{$('res').hidden=true;home()});$('skip').onclick=()=>{S.tut=true;save();S.open?home():setup(0)};$('how').onclick=()=>practice();$('back').onclick=()=>{if(g.state=='ready')home()};
 setInterval(()=>{if(!$('home').hidden)tickHearts()},500);
 // どのボタンも、押すと小さく鳴る
