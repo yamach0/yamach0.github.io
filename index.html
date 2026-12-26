@@ -4,67 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akarie（アカリエ）</title>
-<meta name="description" content="Akarie（アカリエ）は、子どもが楽しく学べるアプリを作る個人のアプリ制作工房です。">
-<link rel="icon" href="favicon.png">
+<meta name="description" content="Akarie（アカリエ）は、子どもが楽しく学べるアプリと、すぐに遊べるゲームを作る個人の制作工房です。">
 <meta name="google-site-verification" content="IqELHgQKK407rFqSLWDR1eQ4TCYcIIwKj_elySplSzU" />
+<link rel="icon" href="favicon.png">
+<link rel="canonical" href="https://yamach0.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akarie">
+<meta property="og:title" content="Akarie（アカリエ）">
+<meta property="og:description" content="子どもが楽しく学べるアプリと、すぐに遊べるゲームを作る個人の制作工房です。">
+<meta property="og:url" content="https://yamach0.github.io/">
+<meta property="og:image" content="https://yamach0.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@500;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root{--bg:#fbf3e4;--card:#fffaf0;--ink:#4a3a2c;--muted:#7a6a5a;--accent:#4f7d5a;--line:#e8dcc6}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;line-height:1.8}
-  .wrap{max-width:720px;margin:0 auto;padding:48px 16px 64px}
-  header{text-align:center;margin-bottom:40px}
-  h1{font-size:2.4rem;margin:0;letter-spacing:.04em}
-  h1 small{display:block;font-size:1rem;color:var(--muted);font-weight:normal;letter-spacing:.2em}
-  .lead{margin-top:16px}
-  h2{font-size:1.2rem;border-left:6px solid var(--accent);padding-left:10px;margin:40px 0 16px}
-  .app{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
-  .app img{width:96px;height:96px;border-radius:22px;flex:none}
-  .app h3{margin:0 0 4px;font-size:1.15rem}
-  .app p{margin:0;color:var(--muted);font-size:.95rem}
-  a{color:var(--accent)}
-  .links{margin-top:8px;font-size:.95rem}
-  dl{display:grid;grid-template-columns:7em 1fr;gap:6px 12px;margin:0}
-  dt{color:var(--muted)}
-  dd{margin:0;overflow-wrap:anywhere}
-  .en{margin-top:48px;padding-top:24px;border-top:1px dashed var(--line);font-size:.95rem;color:var(--muted)}
-  footer{margin-top:48px;text-align:center;font-size:.85rem;color:var(--muted)}
-  @media (max-width:480px){.app{flex-direction:column;text-align:center}}
+.hero{position:relative;height:clamp(560px,84vh,760px);background:linear-gradient(#39417f,#7b62a3 38%,#f0958c 68%,#ffd3ad 88%);color:#fff;overflow:hidden}
+.hero .txt{position:relative;z-index:2;padding-top:clamp(84px,11vh,120px)}
+.hero h1{font-size:clamp(52px,9vw,104px);line-height:1}
+.hero h1 small{display:block;font-size:18px;margin-top:10px}
+.hero p{margin-top:16px;font-size:clamp(17px,2vw,20px);font-weight:700;max-width:24em}
+.hero>.hills{position:absolute;inset:auto 0 0;width:100%;height:62%}
+.hero img,.shop{position:absolute;bottom:0}
+.king{width:clamp(180px,25vw,310px);right:7%;bottom:7%!important;animation:br 3.2s ease-in-out infinite alternate;transform-origin:50% 100%}
+.me{width:clamp(84px,10vw,128px);right:calc(9% + clamp(180px,25vw,310px));bottom:4%!important}
+.shop{width:clamp(150px,23vw,290px);left:6%;bottom:12%!important}
+@keyframes br{to{transform:scale(1.02,1.035)}}@media(prefers-reduced-motion:reduce){.king{animation:none}}
+.maou{background:var(--grass);position:relative;overflow:hidden}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.two p{margin-top:14px;max-width:32em}
+.gang{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:6px}
+.gang .big{grid-column:1/-1;width:62%;margin:auto}
+.machi{background:#ffe9c9}
+.machi .pic{background:#fbe6c3;border-radius:22%;width:min(340px,78%);margin:auto;overflow:hidden;border:6px solid #4a3a2c}
+.machi .pic img{width:100%;height:auto}
+.sub{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}.sub a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+.about{background:var(--dusk);color:#fff}
+.about dl{margin:20px 0 0;display:grid;grid-template-columns:6em 1fr;gap:10px}.about dd{margin:0;overflow-wrap:anywhere}.about dt{color:var(--lamp);font-weight:700}
+@media(max-width:700px){.two{grid-template-columns:1fr}.hero{height:640px}.king{right:3%}.me{right:calc(1% + clamp(180px,25vw,310px));bottom:1%!important}.shop{bottom:26%!important;left:4%;width:150px}.machi .pic{width:220px;order:-1}.gang .big{width:70%}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
+<nav class="nav" style="color:#fff"><div class="in"><a class="logo" href="./">Akarie</a><div><a href="#works">ゲームとアプリ</a><a href="#contact">お問い合わせ</a></div></div></nav>
+<header class="hero">
+  <svg class="hills" viewBox="0 0 1200 470" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 190Q220 60 470 170T900 120t300 90v260H0z" fill="#8b5f9a"/>
+    <path d="M0 290Q180 170 430 250t420-20 350 40v200H0z" fill="#5c6f8f"/>
+    <path d="M0 360Q240 250 560 340t640-30v160H0z" fill="#4c8a63"/>
+    <path d="M0 440Q320 350 660 405t540-15v80H0z" fill="#6fb552"/>
+  </svg>
+  <svg class="shop" viewBox="0 0 290 270" aria-hidden="true" style="height:auto" fill="none" stroke="#33264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 118h218v146H36z" fill="#fff0cf"/><path d="M200 121h51v140h-51z" fill="#e5c08f" stroke="none"/>
+    <path d="M62 40h166v34H62z" fill="#fffaf0"/><path d="M52 40l18-22h150l18 22z" fill="#3f7a56"/>
+    <path d="M10 122l40-50h190l40 50z" fill="#5a9c6c"/><path d="M196 75h42l37 44h-54z" fill="#3f7a56" stroke="none"/>
+    <path d="M56 158h88v62H56z" fill="#ffd24a"/><path d="M100 158v62M56 188h88"/>
+    <path d="M168 152h60v112h-60z" fill="#a8623a"/><path d="M180 164h36v34h-36z" fill="#ffd24a"/><circle cx="217" cy="218" r="3" fill="#33264d"/>
+    <path d="M48 122h194v24H48z" fill="#3a5fa8"/><path d="M96 122v24M145 122v24M194 122v24"/>
+    <path d="M22 124v12M268 124v12"/><ellipse cx="22" cy="152" rx="13" ry="17" fill="#ff7a5c"/><ellipse cx="268" cy="152" rx="13" ry="17" fill="#ff7a5c"/>
+    <text x="145" y="65" text-anchor="middle" font-size="23" fill="#33264d" stroke="none" font-family="Mochiy Pop One,sans-serif">おにぎり</text>
+  </svg>
+  <img class="me" src="maou/img/hero0.svg" alt="ヤマネの子の主人公">
+  <img class="king" src="maou/img/king0.svg" alt="ベッドで寝ている魔王">
+  <div class="in txt">
     <h1>Akarie<small>アカリエ</small></h1>
-    <p class="lead">子どもが楽しく学べるアプリを作っている、個人のアプリ制作工房です。</p>
-  </header>
-
-  <h2>アプリ</h2>
-  <div class="app">
-    <img src="machikado-icon.png" alt="まちかどバイト算数のアイコン">
-    <div>
-      <h3>まちかどバイト算数</h3>
-      <p>町のお店でアルバイトをしながら、小学校の算数を楽しく練習できるゲームです。iPhone・iPad 向けに App Store で配信中です（Android 版は準備中）。</p>
-      <div class="links">
-        <a href="https://apps.apple.com/jp/app/id6820797295">App Store</a> ・
-        <a href="https://yamach0.github.io/machikado-baito-sansu-support/">サポート</a> ・
-        <a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">プライバシーポリシー</a>
-      </div>
-    </div>
+    <p>子どもが楽しく学べるアプリと、すぐに遊べるゲームを作っている、個人の制作工房です。</p>
   </div>
-
-  <h2>お問い合わせ</h2>
-  <dl>
-    <dt>屋号</dt><dd>Akarie（アカリエ）</dd>
-    <dt>メール</dt><dd><a href="mailto:machikado.baito.sansu@gmail.com">machikado.baito.sansu@gmail.com</a></dd>
-  </dl>
-
-  <section class="en" lang="en">
-    <strong>Akarie</strong> is an independent studio making playful learning apps for children.<br>
-    App: <em>Machikado Baito Sansu</em> (math practice through part-time jobs in a small town).<br>
-    Contact: <a href="mailto:machikado.baito.sansu@gmail.com">machikado.baito.sansu@gmail.com</a>
-  </section>
-
-  <footer>© 2026 Akarie</footer>
-</div>
+</header>
+<main id="works">
+<section class="maou band"><div class="in two">
+  <div>
+    <h2>魔王が起きるまで</h2>
+    <p>魔王が寝ているあいだの45秒で、どこまで強くなれる？ 自分より小さい数字の敵にぶつかって数字を増やし、起きる前に魔王をたおすゲームです。</p>
+    <div class="row"><a class="btn go soon" data-link="demo" data-label="体験版であそぶ">体験版は準備中</a><a class="btn" href="maou/">くわしく見る</a></div>
+  </div>
+  <div class="gang"><img class="big" src="maou/img/king5.svg" alt=""><img src="maou/img/sheep.svg" alt=""><img src="maou/img/hero2.svg" alt=""><img src="maou/img/owl.svg" alt=""></div>
+</div></section>
+<section class="machi band"><div class="in two">
+  <div class="pic"><img src="machikado-icon.png" width="256" height="256" alt="まちかどバイト算数のアイコン。丘の上のおにぎり屋"></div>
+  <div>
+    <h2>まちかどバイト算数</h2>
+    <p>町のお店でアルバイトをしながら、小学校の算数を楽しく練習できるゲームです。iPhone・iPad 向けに配信中です。Android 版は準備中です。</p>
+    <div class="row"><a class="btn" href="https://apps.apple.com/jp/app/id6820797295">App Store で見る</a></div>
+    <div class="sub"><a href="https://yamach0.github.io/machikado-baito-sansu-support/">サポート</a><a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">プライバシーポリシー</a></div>
+  </div>
+</div></section>
+</main>
+<section class="about band" id="contact"><div class="in two">
+  <div><h2>お問い合わせ</h2>
+    <dl><dt>屋号</dt><dd>Akarie（アカリエ）</dd><dt>メール</dt><dd><a href="mailto:machikado.baito.sansu@gmail.com">machikado.baito.sansu@gmail.com</a></dd></dl></div>
+  <div lang="en"><h3>About Akarie</h3><p>Akarie is an independent studio making playful learning apps for children and quick, pick-up-and-play games. <em>Machikado Baito Sansu</em>, a math practice game set in a small town, is on the App Store.</p></div>
+</div></section>
+<footer><div class="in"><span>© 2026 Akarie</span></div></footer>
+<script src="links.js"></script>
 </body>
 </html>

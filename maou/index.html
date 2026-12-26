@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔王が起きるまで</title>
+<meta name="description" content="45秒で なにができる？ 寝ている魔王が起きる前に、小さい数字の敵から順にたおして強くなるアクションゲーム。">
+<link rel="icon" href="img/hero0.svg">
+<link rel="canonical" href="https://yamach0.github.io/maou/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akarie">
+<meta property="og:title" content="魔王が起きるまで">
+<meta property="og:description" content="45秒で なにができる？ 寝ている魔王が起きる前に、強くなってたおせ。">
+<meta property="og:url" content="https://yamach0.github.io/maou/">
+<meta property="og:image" content="https://yamach0.github.io/maou/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@500;700&display=swap">
+<link rel="stylesheet" href="../site.css">
+<style>
+.hero{position:relative;min-height:clamp(600px,88vh,780px);background:linear-gradient(#8fd6ff,#d8f3ff 60%);overflow:hidden;text-align:center}
+.hero .hill{position:absolute;inset:auto 0 0;width:100%;height:52%}
+.hero .txt{position:relative;z-index:2;padding-top:76px}
+.hero h1{font-size:clamp(34px,7.6vw,76px);color:#fff;-webkit-text-stroke:.2em var(--ink);paint-order:stroke fill;line-height:1.25}
+.hero p{font-weight:700;font-size:clamp(18px,2.4vw,24px);margin-top:4px}
+.hero .row{justify-content:center;margin-top:16px}
+.cast{position:absolute;inset:auto 0 3%;height:min(48%,350px);width:min(1000px,100%);margin:auto}
+.cast figure{position:absolute;bottom:0;margin:0;width:var(--w);left:var(--x)}
+.cast img{width:100%}
+.cast b,.fight b{display:block;font:400 clamp(20px,3vw,34px)/1 "Mochiy Pop One",sans-serif;color:#fff;-webkit-text-stroke:.28em var(--ink);paint-order:stroke fill;text-align:center}
+.cast .k img{animation:br 3.2s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes br{to{transform:scale(1.02,1.035)}}@media(prefers-reduced-motion:reduce){.cast .k img{animation:none}}
+.how{background:var(--lamp)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,48px);margin:28px 0 0;padding:0;list-style:none}
+.fight{display:flex;align-items:end;justify-content:center;gap:8px;height:190px;margin-bottom:12px}.fight div{width:44%}.fight .solo{width:66%}.fight img{max-height:150px;margin:auto}
+.fight b{font-size:30px}
+.steps p{margin-top:4px}
+.kings{background:var(--dusk);color:#fff}
+.kings p.l{margin-top:10px;max-width:36em}
+.kings ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:26px 16px;text-align:center}
+.kings li{font-weight:700;line-height:1.5}.kings li span{display:block;font-size:14px;color:var(--lamp)}
+.kings img{width:min(150px,100%);margin:0 auto 6px}
+.get{background:var(--peach)}
+.stores{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}.stores .btn{width:100%;margin-top:8px}
+@media(max-width:700px){.steps{grid-template-columns:1fr}.fight{height:170px;max-width:340px;margin-inline:auto}.steps li{text-align:center}.kings ul{grid-template-columns:repeat(2,1fr)}.stores{grid-template-columns:1fr}.cast .h2{display:none}.hero{min-height:560px}.cast{height:300px}.cast figure{width:27%;left:0}.cast .k{width:56%;left:22%}.cast figure:last-child{left:74%;width:25%}.cast .k{bottom:34px}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="in"><a class="logo" href="../">Akarie</a><div><a href="#how">あそびかた</a><a href="#get">アプリ版・Steam版</a></div></div></nav>
+<header class="hero">
+  <svg class="hill" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130Q260 0 560 100t640-30v330H0z" fill="#b9e58a"/><path d="M0 220Q340 110 700 200t500-40v240H0z" fill="#8fd15a"/><path d="M0 340Q400 270 760 325t440-25v100H0z" fill="#6fb552"/></svg>
+  <div class="in txt"><h1>魔王が起きるまで</h1><p>45秒で なにができる？</p>
+  <div class="row"><a class="btn go soon" data-link="demo" data-label="体験版であそぶ">体験版は準備中</a><a class="btn" id="share" href="https://twitter.com/intent/tweet?text=%E9%AD%94%E7%8E%8B%E3%81%8C%E8%B5%B7%E3%81%8D%E3%82%8B%E3%81%BE%E3%81%A7%2045%E7%A7%92%E3%81%A7%20%E3%81%AA%E3%81%AB%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%9F&amp;url=https%3A%2F%2Fyamach0.github.io%2Fmaou%2F">X に共有</a></div></div>
+  <div class="cast">
+    <figure style="--x:3%;--w:16%"><b>5</b><img src="img/hero0.svg" alt="主人公、数字は5"></figure>
+    <figure class="h2" style="--x:21%;--w:13%"><b>3</b><img src="img/sheep.svg" alt="ひつじ、数字は3"></figure>
+    <figure class="k" style="--x:33%;--w:34%"><b>1500</b><img src="img/king0.svg" alt="寝ている魔王、数字は1500"></figure>
+    <figure class="h2" style="--x:68%;--w:13%"><b>8</b><img src="img/clock.svg" alt="目ざまし時計、数字は8"></figure>
+    <figure style="--x:82%;--w:15%"><b>20</b><img src="img/bear.svg" alt="くま、数字は20"></figure>
+  </div>
+</header>
+<section class="how band" id="how"><div class="in"><h2>小さい数字から、ぶつかるだけ</h2>
+<ol class="steps">
+  <li><div class="fight"><div><b>5</b><img src="img/hero0.svg" alt=""></div><div><b>3</b><img src="img/sheep.svg" alt=""></div></div><h3>自分以下の数字をねらう</h3><p>5 のあなたは、3 のひつじに勝てます。大きい数字には、まだ近づかないこと。</p></li>
+  <li><div class="fight"><div class="solo"><b>8</b><img src="img/hero1.svg" alt=""></div></div><h3>たおした数字が足される</h3><p>5 と 3 で 8。強くなると見た目も変わり、さっきまで逃げていた敵に勝てるようになります。</p></li>
+  <li><div class="fight"><div class="solo"><b>1500</b><img src="img/king0-up.svg" alt=""></div></div><h3>45秒で魔王が起きる</h3><p>目をさます前に魔王の数字を超えて、ベッドまで走ってください。</p></li>
+</ol></div></section>
+<section class="kings band"><div class="in"><h2>10の場所で、10人の魔王が寝ています</h2><p class="l">全部で100ステージ。日替わりの「きょうの魔王」もあります。体験版で遊べるのは、はじめの5ステージです。</p><ul id="kings">
+  <li><img src="img/king0.svg" alt="" loading="lazy"><span>のはら</span>ねぼすけ大王</li>
+  <li><img src="img/king1.svg" alt="" loading="lazy"><span>もり</span>もりのいびき王</li>
+  <li><img src="img/king2.svg" alt="" loading="lazy"><span>ゆきはら</span>ふとん大王</li>
+  <li><img src="img/king3.svg" alt="" loading="lazy"><span>さばく</span>ひるね王</li>
+  <li><img src="img/king4.svg" alt="" loading="lazy"><span>うみべ</span>うたたね船長</li>
+  <li><img src="img/king5.svg" alt="" loading="lazy"><span>おかしの国</span>ぷるぷる女王</li>
+  <li><img src="img/king6.svg" alt="" loading="lazy"><span>おもちゃ箱</span>ねじまき大王</li>
+  <li><img src="img/king7.svg" alt="" loading="lazy"><span>かざん</span>ねごと魔神</li>
+  <li><img src="img/king8.svg" alt="" loading="lazy"><span>よるの城</span>ねむりの王</li>
+  <li><img src="img/king9.svg" alt="" loading="lazy"><span>ゆめの空</span>ゆめの大魔王</li>
+</ul></div></section>
+<section class="get band" id="get"><div class="in"><h2>つづきはアプリ版と Steam 版で</h2><p>どちらも準備中です。公開したら、ここからダウンロードできます。</p>
+<div class="stores">
+  <div><h3>iPhone・iPad</h3><a class="btn soon" data-link="appstore" data-label="App Store で見る">準備中</a></div>
+  <div><h3>Android</h3><a class="btn soon" data-link="gplay" data-label="Google Play で見る">準備中</a></div>
+  <div><h3>パソコン</h3><a class="btn soon" data-link="steam" data-label="Steam で見る">準備中</a></div>
+</div></div></section>
+<footer><div class="in"><span>© 2026 Akarie</span><a href="../#contact">お問い合わせ</a></div></footer>
+<script src="../links.js"></script>
+</body>
+</html>
