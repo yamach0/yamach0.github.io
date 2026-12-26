@@ -265,3 +265,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .work h3 { font-size: 1.5rem; line-height: 1.4; margin: 2px 0 6px; }
 .work .body > p:not(.tag) { margin: 0 0 18px; color: var(--muted); }
 .work .cta { margin-top: auto; }
+
+/* 英語のページ */
+:lang(en) .logo-text.long { font-size: clamp(2.2rem, 5.6vw, 3.5rem); }
+:lang(en) .btn { letter-spacing: 0; }
