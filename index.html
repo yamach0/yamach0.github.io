@@ -36,7 +36,7 @@
 .gang{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:6px}
 .gang .big{grid-column:1/-1;width:62%;margin:auto}
 .machi{background:#ffe9c9}
-.machi .pic{background:#fbe6c3;border-radius:22%;width:min(340px,78%);margin:auto;overflow:hidden;border:6px solid #4a3a2c}
+.machi .pic{display:block;background:#fbe6c3;border-radius:22%;width:min(340px,78%);margin:auto;overflow:hidden;border:6px solid #4a3a2c}
 .machi .pic img{width:100%;height:auto}
 .sub{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}.sub a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
 .about{background:var(--dusk);color:#fff}
@@ -80,12 +80,12 @@
   <div class="gang"><img class="big" src="maou/img/king5.svg" alt=""><img src="maou/img/sheep.svg" alt=""><img src="maou/img/hero2.svg" alt=""><img src="maou/img/owl.svg" alt=""></div>
 </div></section>
 <section class="machi band"><div class="in two">
-  <div class="pic"><img src="machikado-icon.png" width="256" height="256" alt="まちかどバイト算数のアイコン。丘の上のおにぎり屋"></div>
+  <a class="pic" href="https://yamach0.github.io/machikado-baito-sansu-support/"><img src="machikado-icon.png" width="256" height="256" alt="まちかどバイト算数のホームページへ"></a>
   <div>
     <h2>まちかどバイト算数</h2>
     <p>町のお店でアルバイトをしながら、小学校の算数を楽しく練習できるゲームです。iPhone・iPad 向けに配信中です。Android 版は準備中です。</p>
-    <div class="row"><a class="btn" href="https://apps.apple.com/jp/app/id6820797295">App Store で見る</a></div>
-    <div class="sub"><a href="https://yamach0.github.io/machikado-baito-sansu-support/">サポート</a><a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">プライバシーポリシー</a></div>
+    <div class="row"><a class="btn" href="https://apps.apple.com/jp/app/id6820797295">App Store で見る</a><a class="btn" href="https://yamach0.github.io/machikado-baito-sansu-support/">ホームページ</a></div>
+    <div class="sub"><a href="https://yamach0.github.io/machikado-baito-sansu-support/privacy.html">プライバシーポリシー</a></div>
   </div>
 </div></section>
 </main>
