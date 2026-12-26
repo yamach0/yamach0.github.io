@@ -996,7 +996,7 @@ function tick(dt){music();now+=dt;pop=Math.max(0,pop-dt*5);shake=Math.max(0,shak
   if(g.woke&&o<w&&endT>=w){if(g.state=='win'){g.x=g.kx;g.y=g.ky+130}se('bonk')}
   if(g.state=='win'&&o<=.35&&endT>.35){fx.push({t:0,d:1.3,kg:1,x:g.kx,y:g.ky+100,vx:260,vy:-760});spark(g.kx,g.ky,'#ffc83d',34);spark(g.kx,g.ky,'#fff',20);shake=calm?0:1.4;if(band&&!S.mute)band.win(AC.currentTime+.02)}
   if(endT>(g.state=='win'?1.6:1.7)){endT=0;tx=null;if(g.state=='lose'&&!daily&&!conted&&g.p>=g.K*.4&&!lastCont&&(HOST.ads||S.coins>=CONT))askCont();else finish()}}
- if(tx!==null&&(g.state=='run'||endT||g.state=='ready'||g.state=='count')){const mx=Math.max(0,W/2-Math.max(0,W/2+30-vw/2/sc)),a=1-Math.exp(-dt*(endT?6:9));tx=Math.max(W/2-mx,Math.min(W/2+mx,tx));const lo=vh/2/sc-150-($('hud').offsetTop-8)/sc,hi=H+40-vh/2/sc+(g.state=='ready'?120:60);ty=lo<hi?Math.max(lo,Math.min(hi,ty)):H/2;cam.x+=(tx-cam.x)*a;cam.y+=(ty-cam.y)*a}
+ if(tx!==null&&(g.state=='run'||endT||g.state=='ready'||g.state=='count')){const mx=Math.max(0,W/2+30-vw/2/sc),a=1-Math.exp(-dt*(endT?6:9));tx=Math.max(W/2-mx,Math.min(W/2+mx,tx));const lo=vh/2/sc-150-($('hud').offsetTop-8)/sc,hi=H+40-vh/2/sc+(g.state=='ready'?120:60);ty=lo<hi?Math.max(lo,Math.min(hi,ty)):H/2;cam.x+=(tx-cam.x)*a;cam.y+=(ty-cam.y)*a}
  $('sec').textContent=g.time.toFixed(1);$('fill').style.transform=`scaleX(${Math.max(0,Math.min(1,g.time/g.max))})`;$('hud').classList.toggle('hot',g.time<=5);$('sec').classList.toggle('fast',!!g.alarm&&g.state=='run')}
 let last=0;const loop=t=>{const dt=Math.min(.04,(t-last)/1e3||0);last=t;if(!document.hidden){tick(dt);if($('home').hidden)draw()}requestAnimationFrame(loop)};
 // ページが新しくなっても、選んでいたステージから続ける
