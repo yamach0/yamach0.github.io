@@ -1,7 +1,7 @@
 // サイト全体のリンク。空文字 '' のあいだは「準備中」と表示されます。
 // 公開したら URL を入れるだけで、全ページのボタンが切り替わります。
 window.AKARIE_LINKS = {
-  demo: '',      // 体験版（置いたら 'https://yamach0.github.io/maou/play/'）
+  demo: 'https://yamach0.github.io/maou/play/',  // 体験版（最初の5ステージ）
   appstore: '',  // 魔王が起きるまで App Store
   gplay: '',     // 魔王が起きるまで Google Play
   steam: ''      // 魔王が起きるまで Steam
